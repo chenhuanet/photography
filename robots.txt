@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://photography.chenhua.net/sitemap.xml
