@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="示意图：光圈与景深：f/64 把近景到远景都收进焦点">
+  <rect width="1200" height="520" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="50" font-size="24">光圈与景深</text>
+    <text x="60" y="78" font-size="14" fill="#6b6258">f/64 为什么能把前后都拍清楚</text>
+  </g>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#8a5a3b"/></marker></defs>
+
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <rect x="80" y="150" width="120" height="180" fill="#d9cdb8" stroke="#3d372f"/>
+    <text x="140" y="245" text-anchor="middle" font-size="16">相机</text>
+    <text x="140" y="266" text-anchor="middle" font-size="12" fill="#6b6258">f/64</text>
+    <path d="M200 210 L520 150 L520 330 Z" fill="#c9763c" opacity="0.12"/>
+    <path d="M200 240 L900 215 L900 265 Z" fill="#4f7186" opacity="0.12"/>
+    <line x1="520" y1="120" x2="520" y2="380" stroke="#3d372f" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <line x1="900" y1="120" x2="900" y2="380" stroke="#3d372f" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <text x="520" y="410" text-anchor="middle" font-size="14">近景</text>
+    <text x="900" y="410" text-anchor="middle" font-size="14">远景</text>
+    <text x="740" y="310" text-anchor="middle" font-size="15" fill="#8a5a3b">f/64 的景深把近景到远景一起收进焦点</text>
+    <text x="740" y="334" text-anchor="middle" font-size="12" fill="#6b6258">At f/64 the depth of field stretches from foreground to distance</text>
+    <text x="80" y="460" font-size="13" fill="#2a2622">光圈越小，景深越深；代价是进光少、曝光长。f/64 把这两件事都变成了美学立场。</text>
+    <text x="80" y="482" font-size="12" fill="#6b6258">A smaller aperture deepens focus and costs light; f/64 turned both facts into an aesthetic position.</text>
+  </g>
+  <text x="1140" y="500" text-anchor="end" font-size="12" fill="#b23a2e" font-family="'Noto Serif SC','Songti SC',serif">示意图 · 本站绘制</text>
+</svg>

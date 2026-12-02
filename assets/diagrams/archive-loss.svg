@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="示意图：数字照片格式的时间线：从 JPEG 到云端，可读性由解码器决定">
+  <rect width="1200" height="520" fill="#f6f2ea"/>
+  <g font-family="'Noto Serif SC','Songti SC',serif" fill="#2a2622">
+    <text x="60" y="50" font-size="24">格式与迁移</text>
+    <text x="60" y="78" font-size="14" fill="#6b6258">档案的寿命由解码器决定</text>
+  </g>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#8a5a3b"/></marker></defs>
+
+  <g font-family="'Noto Serif SC','Songti SC',serif">
+    <line x1="80" y1="360" x2="1120" y2="360" stroke="#3d372f" stroke-width="1.4"/>
+<circle cx="100" cy="360" r="6" fill="#8a5a3b"/><text x="100" y="392" text-anchor="middle" font-size="14">1990</text><rect x="30" y="220" width="140" height="60" rx="4" fill="#efe7d8" stroke="#3d372f" stroke-width="1.4"/><text x="100.0" y="248.0" text-anchor="middle" font-size="17" fill="#2a2622">JPEG</text><text x="100.0" y="270.0" text-anchor="middle" font-size="12" fill="#6b6258">格式</text><circle cx="310" cy="360" r="6" fill="#8a5a3b"/><text x="310" y="392" text-anchor="middle" font-size="14">2000</text><rect x="240" y="220" width="140" height="60" rx="4" fill="#efe7d8" stroke="#3d372f" stroke-width="1.4"/><text x="310.0" y="248.0" text-anchor="middle" font-size="17" fill="#2a2622">TIFF</text><text x="310.0" y="270.0" text-anchor="middle" font-size="12" fill="#6b6258">格式</text><circle cx="520" cy="360" r="6" fill="#8a5a3b"/><text x="520" y="392" text-anchor="middle" font-size="14">2010</text><rect x="450" y="220" width="140" height="60" rx="4" fill="#efe7d8" stroke="#3d372f" stroke-width="1.4"/><text x="520.0" y="248.0" text-anchor="middle" font-size="17" fill="#2a2622">RAW</text><text x="520.0" y="270.0" text-anchor="middle" font-size="12" fill="#6b6258">格式</text><circle cx="730" cy="360" r="6" fill="#8a5a3b"/><text x="730" y="392" text-anchor="middle" font-size="14">2020</text><rect x="660" y="220" width="140" height="60" rx="4" fill="#efe7d8" stroke="#3d372f" stroke-width="1.4"/><text x="730.0" y="248.0" text-anchor="middle" font-size="17" fill="#2a2622">HEIF</text><text x="730.0" y="270.0" text-anchor="middle" font-size="12" fill="#6b6258">格式</text><circle cx="940" cy="360" r="6" fill="#8a5a3b"/><text x="940" y="392" text-anchor="middle" font-size="14">2026</text><rect x="870" y="220" width="140" height="60" rx="4" fill="#efe7d8" stroke="#3d372f" stroke-width="1.4"/><text x="940.0" y="248.0" text-anchor="middle" font-size="17" fill="#2a2622">云 / 平台</text><text x="940.0" y="270.0" text-anchor="middle" font-size="12" fill="#6b6258">格式</text>
+    <path d="M100 150 L1070 150" stroke="#b23a2e" stroke-width="1.2" stroke-dasharray="6 5"/>
+    <text x="100" y="132" font-size="13" fill="#b23a2e">可读性 / 可迁移性</text>
+    <text x="80" y="440" font-size="13">格式越新，越依赖软件与平台；档案的寿命不再由纸决定，而由解码器决定。</text>
+    <text x="80" y="462" font-size="12" fill="#6b6258">The newer the format, the more it depends on software; archival life is decided by decoders, not paper.</text>
+    <text x="80" y="492" font-size="12" fill="#6b6258">每一次迁移都保留一些东西，也丢掉一些东西：色彩、元数据、还是打开它的能力。</text>
+  </g>
+  <text x="1140" y="500" text-anchor="end" font-size="12" fill="#b23a2e" font-family="'Noto Serif SC','Songti SC',serif">示意图 · 本站绘制</text>
+</svg>
